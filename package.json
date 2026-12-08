@@ -1,0 +1,18 @@
+{
+  "name": "awl-570",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AWL 570 multi-pass filter study service with cross-device progress sync",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "data:fetch": "node scripts/fetch-youdao.mjs",
+    "data:finalize": "node scripts/finalize-data.mjs",
+    "data": "npm run data:fetch && npm run data:finalize",
+    "check": "node --check server/index.js && node --check server/store.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
